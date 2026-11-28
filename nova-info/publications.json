@@ -1,6 +1,31 @@
 {
  "videos": [
   {
+   "slug": "mars",
+   "title": "Et si on colonisait Mars ?",
+   "yt_title": "Et si on colonisait Mars ? 🔴 Ce qui arriverait vraiment",
+   "yt_description": "Et si des milliers d'humains s'installaient sur Mars demain ? Air 100 fois trop mince, radiations, messages à 22 minutes…\n\nAujourd'hui, seuls des robots roulent sur Mars. En avril 2026, la mission Artemis II (NASA) a envoyé quatre astronautes autour de la Lune, une étape vers Mars ; selon la presse, SpaceX aurait repoussé en février 2026 ses missions vers Mars de cinq à sept ans pour se concentrer sur la Lune (information relayée par des médias, non vérifiée à la source). Mars est un monde extrême : pression de l'air ≈ 0,6 % de celle de la Terre, température moyenne ≈ −60 °C, gravité ≈ 38 % de celle de la Terre (NASA). Si des milliers d'humains s'y installaient (scénario hypothétique) : voyage de plusieurs mois avec ≈ 1,8 millisievert de radiations par jour (Science, 2013) ; air irrespirable (l'instrument MOXIE de Perseverance a fabriqué 122 grammes d'oxygène en tout, 2021-2023) ; messages qui mettent de 3 à 22 minutes pour arriver sur Terre ; personne ne sait comment des enfants grandiraient avec 0,38 g. Et on ne peut pas transformer Mars en nouvelle Terre avec les technologies actuelles (Jakosky & Edwards, Nature Astronomy, 2018) : même en faisant fondre les glaces des pôles, la pression de l'air resterait des dizaines de fois trop faible.\n\nSources :\n• NASA / JPL — Mars at a glance ; Mars Fact Sheet (gravité 0,38 ; atmosphère > 95 % de CO₂) ; NASA Goddard / LASP — « Mars terraforming not possible using present-day technology » (30/07/2018 ; pression ≈ 0,6 % de celle de la Terre)\n• Jakosky B.M. & Edwards C.S. — Inventory of CO2 available for terraforming Mars, Nature Astronomy, 2018\n• Zeitlin C. et coll. — Measurements of Energetic Particle Radiation in Transit to Mars on the Mars Science Laboratory, Science, 2013 (≈ 1,8 mSv/jour ; ≈ 0,66 Sv l'aller-retour)\n• NASA / JPL — MOXIE completes Mars mission (06/09/2023 ; 122 g d'oxygène, 16 essais) ; NASA, réseau de relais martien (délai de 3 à 22 minutes dans un sens)\n• NASA — Artemis II (lancement du 01/04/2026) ; presse (Wall Street Journal via SpaceNews, Yahoo Finance) — SpaceX repousse ses missions Mars de 5 à 7 ans (février 2026) : relayé, non vérifié à la source\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#EtSi #Mars #Espace #Science #Shorts",
+   "tt_caption": "Et si on colonisait Mars ? 🔴 Un air 100 fois trop mince, des messages à 22 minutes… Tu partirais vivre sur Mars ? #etsi #mars #espace #spacex #apprendresurtiktok",
+   "pinned_comment": "Tu partirais vivre sur Mars ? 🔴🚀 Dis-moi pourquoi en commentaire !",
+   "hashtags_yt": [
+    "#EtSi",
+    "#Mars",
+    "#Espace",
+    "#Science",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#etsi",
+    "#mars",
+    "#espace",
+    "#spacex",
+    "#apprendresurtiktok"
+   ],
+   "cover": "nova-info/covers/mars.jpg",
+   "duration_s": 84.847,
+   "status": "à valider"
+  },
+  {
    "slug": "intemperies",
    "title": "Et s'il n'y avait pas d'intempéries ?",
    "yt_title": "Et s'il n'y avait pas d'intempéries ? ⛈️ Ce qui arriverait vraiment",
