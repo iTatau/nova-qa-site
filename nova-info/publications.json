@@ -1,6 +1,33 @@
 {
  "videos": [
   {
+   "slug": "avalanche",
+   "title": "Comment survivre à une avalanche ?",
+   "yt_title": "Avalanche : comment survivre ? 🏔️ (ce qu'il ne faut PAS faire, et ce qu'il faut faire)",
+   "yt_description": "Tu skies hors-piste, la pente se détache : tu as environ 15 minutes. Les gestes qui sauvent.\n\n⚠️ Information générale de prévention, pas une formation : seules une formation (ANENA, guides, clubs alpins) et le matériel adapté préparent réellement. Selon la presse, plus de trente personnes sont mortes dans des avalanches en France l'hiver 2025-2026 (bilan non officiel) ; la moyenne ANENA est de 22 décès par an sur 2015-2025. Si on est dégagé en moins de 15 minutes, les chances de survie sont d'environ 9 sur 10 ; après 35 minutes, environ 3 sur 10 (études suisses, valeurs variables selon les études). À NE PAS FAIRE : partir sans lire le bulletin d'avalanche, partir sans détecteur (DVA), pelle et sonde, crier sous la neige (on gaspille son air), attendre les secours quand on est témoin (ils arrivent rarement en moins de 15 minutes). À FAIRE : 1) si on est emporté : fermer la bouche, protéger ses voies respiratoires et nager pour rester en surface ; 2) quand ça s'arrête : faire une poche d'air avec les mains devant le visage avant que la neige ne durcisse, puis rester calme ; 3) témoin : repérer l'endroit de la disparition, appeler le 112, passer tous les détecteurs en mode recherche, chercher au signal, sonder, puis creuser. Avant de partir : lire le bulletin (échelle de risque de 1 à 5), prendre le trio détecteur-pelle-sonde et s'entraîner à s'en servir.\n\nSources :\n• ANENA (support de formation « les 15 minutes », fiche secours en avalanche : 112, mode recherche des détecteurs) ; MAIF « Avalanches : ski et loisirs » ; OFSPO/Suisse : documents détecteur-pelle-sonde\n• SLF/WSL (étude de performance des détecteurs, courbe de survie : ≈ 92 % avant 15 min, ≈ 30 % après 35 min)\n• Conseils si emporté : MAIF, IFRC, mon-sejour-en-montagne.com, iloveski.org (fermer la bouche, nager, poche d'air, économiser l'air)\n• Actualité : Planetski (10/05/2026, ≈ 34 décès en France en 2025-26), France 3 Régions, Reporterre (moyenne ANENA 22 par an) ; bulletins de risque (Météo-France / Chamonix)\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Prévention #Avalanche #Montagne #Ski #GestesQuiSauvent #Shorts",
+   "tt_caption": "Avalanche : que faire ? 🏔️ Bulletin • Détecteur • 15 minutes. Partage, ça peut sauver une vie. #prevention #avalanche #montagne #horspiste #gestesquisauvent #apprendresurtiktok",
+   "pinned_comment": "Tu pars hors-piste avec détecteur, pelle et sonde ? 🏔️ Partage cette vidéo avec tes potes de ski !",
+   "hashtags_yt": [
+    "#Prévention",
+    "#Avalanche",
+    "#Montagne",
+    "#Ski",
+    "#GestesQuiSauvent",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#prevention",
+    "#avalanche",
+    "#montagne",
+    "#horspiste",
+    "#gestesquisauvent",
+    "#apprendresurtiktok"
+   ],
+   "cover": "nova-info/covers/avalanche.jpg",
+   "duration_s": 87.203,
+   "status": "à valider"
+  },
+  {
    "slug": "incendie",
    "title": "Comment survivre à un incendie chez toi ?",
    "yt_title": "Incendie chez toi : les gestes pour survivre 🔥 (sors, ferme, appelle)",
