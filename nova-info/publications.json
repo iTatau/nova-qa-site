@@ -1,6 +1,31 @@
 {
  "videos": [
   {
+   "slug": "incendie",
+   "title": "Comment survivre à un incendie chez toi ?",
+   "yt_title": "Incendie chez toi : les gestes pour survivre 🔥 (sors, ferme, appelle)",
+   "yt_description": "Un incendie la nuit chez toi : il te reste 3 minutes. Ce qu'il ne faut PAS faire, et ce qu'il faut faire.\n\n⚠️ Information générale de prévention, pas une formation : chaque incendie est différent. En France, un incendie domestique se déclare toutes les deux minutes selon franceinfo ; les assureurs placent décembre à mars parmi les mois les plus à risque, et début décembre 2026 plusieurs préfectures rappellent les gestes de prévention. Selon des chercheurs américains (UL FSRI), il reste aujourd'hui 3 minutes ou moins pour sortir d'un logement qui brûle, contre 17 minutes il y a quarante ans (estimation américaine). À NE PAS FAIRE : chercher ses affaires, prendre l'ascenseur, ouvrir une porte chaude, rester debout dans la fumée (principal danger). À FAIRE : 1) se baisser et sortir en rampant, un linge mouillé sur le nez et la bouche ; 2) fermer les portes derrière soi sans les verrouiller (dans les essais d'UL, une chambre porte fermée reste autour de 38 °C contre plus de 500 °C porte ouverte) ; 3) une fois dehors, appeler le 18 ou le 112 et ne jamais retourner à l'intérieur. Si tu es bloqué : rester dans une pièce, boucher le bas de la porte avec des serviettes mouillées et se montrer à la fenêtre. Prévention : un détecteur de fumée à chaque étage (testé régulièrement) et un plan de sortie.\n\nSources :\n• SDIS 31 (« L'incendie domestique »), SDIS 47 (« Adopter les bons réflexes en cas d'incendie »), plaquette de la préfecture de l'Oise, UFC-Que Choisir, Macif : consignes françaises (sortir, fermer les portes sans verrouiller, linge humide, 18 ou 112, calfeutrer, se signaler à la fenêtre, détecteur à chaque niveau)\n• UL Fire Safety Research Institute — « Close Before You Doze » (porte fermée ≈ 100 °F / 38 °C contre > 1 000 °F / 540 °C porte ouverte ; temps pour sortir : de 17 minutes à 3 minutes ou moins)\n• franceinfo — « Incendies domestiques : pourquoi les flammes frappent surtout en hiver » (un incendie toutes les deux minutes) ; préfectures du Gers (01/12/2026) et des Vosges (03/12/2026)\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Prévention #Incendie #Pompiers #GestesQuiSauvent #Shorts",
+   "tt_caption": "Incendie chez toi ? 🔥 SORS • FERME • APPELLE (18 ou 112). Il te reste ~3 minutes ! Partage, ça peut sauver une vie. #prevention #incendie #pompiers #gestesquisauvent #apprendresurtiktok",
+   "pinned_comment": "Tu as un détecteur de fumée à chaque étage ? 🔥 Partage cette vidéo avec ta famille !",
+   "hashtags_yt": [
+    "#Prévention",
+    "#Incendie",
+    "#Pompiers",
+    "#GestesQuiSauvent",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#prevention",
+    "#incendie",
+    "#pompiers",
+    "#gestesquisauvent",
+    "#apprendresurtiktok"
+   ],
+   "cover": "nova-info/covers/incendie.jpg",
+   "duration_s": 79.167,
+   "status": "à valider"
+  },
+  {
    "slug": "voiture-eau",
    "title": "Comment survivre si ta voiture tombe à l'eau ?",
    "yt_title": "Voiture tombée à l'eau : les bons gestes pour survivre 🚗🌊 (ceinture, vitre, sortie)",
@@ -22,7 +47,7 @@
     "#apprendresurtiktok"
    ],
    "cover": "nova-info/covers/voiture-eau.jpg",
-   "duration_s": 77.688,
+   "duration_s": 77.945,
    "status": "à valider"
   },
   {
