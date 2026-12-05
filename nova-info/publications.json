@@ -1,6 +1,31 @@
 {
  "videos": [
   {
+   "slug": "voiture-eau",
+   "title": "Comment survivre si ta voiture tombe à l'eau ?",
+   "yt_title": "Voiture tombée à l'eau : les bons gestes pour survivre 🚗🌊 (ceinture, vitre, sortie)",
+   "yt_description": "Ta voiture tombe à l'eau : tu as environ 1 minute. Ceinture, vitre, sortie : les gestes qui sauvent.\n\n⚠️ Information générale de prévention, pas une formation : chaque situation est différente. Une campagne de la Sécurité routière et de la Brigade de sapeurs-pompiers de Paris (lancée le 1er décembre 2026) rappelle qu'en France près d'une personne meurt chaque semaine dans un véhicule immergé (chiffre relayé par l'AFP). Tu as environ une minute pour réagir (Giesbrecht, Université du Manitoba). À NE PAS FAIRE : ouvrir la portière (la pression de l'eau la bloque), perdre du temps avec le téléphone, casser le pare-brise (verre feuilleté, très solide). À FAIRE : 1) garder son calme et détacher sa ceinture tout de suite ; 2) ouvrir la vitre de sa portière, ou la casser avec un brise-vitre en visant un coin si elle ne s'ouvre plus ; 3) sortir par la fenêtre, après avoir aidé les enfants, les plus grands en premier. Dernier recours, si la voiture est déjà entièrement sous l'eau : la pression s'égalise, respirer à fond puis ouvrir la porte et nager vers la surface. Si la berge est trop loin, monter sur le toit et attendre les secours. Prévention : garder un brise-vitre (avec coupe-ceinture) à portée de main, pas dans le coffre ; certaines voitures ont des vitres latérales feuilletées qui ne se cassent pas : vérifie l'étiquette (T = trempé, L = feuilleté).\n\nSources :\n• Sécurité routière / Brigade de sapeurs-pompiers de Paris — campagne « véhicules immergés » (lancement le 01/12/2026) ; chiffres relayés par l'AFP via autoactu.com, fr.qz.com, mesinfos.fr\n• Giesbrecht G., Université du Manitoba (Operation ALIVE) — protocole SWOC, ≈ 1 minute de flottaison ; NPR (26/03/2024), CBS News, JEMS\n• AAA — Vehicle escape tools (verre trempé / feuilleté, viser un coin de la vitre)\n• TCS (Suisse) — « Voiture dans l'eau : que faire ? » ; BEA-TT (France) — étude sur l'immersion des véhicules (octobre 2025) ; RoSPA\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Prévention #SécuritéRoutière #Survie #GestesQuiSauvent #Shorts",
+   "tt_caption": "Ta voiture tombe à l'eau ? 🚗🌊 Tu as 1 minute : CEINTURE → VITRE → SORTIE. Partage, ça peut sauver une vie ! #prevention #securiteroutiere #survie #gestesquisauvent #apprendresurtiktok",
+   "pinned_comment": "Tu as un brise-vitre dans ta voiture ? 🚗 Partage cette vidéo avec quelqu'un qui conduit !",
+   "hashtags_yt": [
+    "#Prévention",
+    "#SécuritéRoutière",
+    "#Survie",
+    "#GestesQuiSauvent",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#prevention",
+    "#securiteroutiere",
+    "#survie",
+    "#gestesquisauvent",
+    "#apprendresurtiktok"
+   ],
+   "cover": "nova-info/covers/voiture-eau.jpg",
+   "duration_s": 77.688,
+   "status": "à valider"
+  },
+  {
    "slug": "mars",
    "title": "Et si on colonisait Mars ?",
    "yt_title": "Et si on colonisait Mars ? 🔴 Ce qui arriverait vraiment",
