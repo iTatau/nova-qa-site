@@ -1,6 +1,87 @@
 {
  "videos": [
   {
+   "slug": "rando-2b",
+   "title": "Nuit en rando : suite B, la forêt",
+   "yt_title": "Nuit en rando, suite B : elle coupe par la forêt 🌲 (le choix le plus risqué)",
+   "yt_description": "Raccourci en forêt, nuit et brouillard, 3 % de batterie : pourquoi couper est le plus risqué.\n\nSuite de « Nuit en rando : tu fais quoi ? » : Léa coupe par la forêt. Dans le noir tous les arbres se ressemblent, le GPS vide la batterie et elle se perd. Ce qu'elle fait bien ensuite : s'arrêter, appeler le 112 et donner sa position tant qu'il reste de la batterie, garder le téléphone allumé, se signaler (frontale vers le sol, 6 coups de sifflet par minute avec 1 minute de pause). Ce choix est le plus risqué : sur la carte couper paraît court, dans le noir c'est ce qui égare. Pour la prochaine fois : rester sur le sentier, prévenir quelqu'un, partir de bonne heure. 🎬 Histoire de fiction (Léa, les horaires, les distances et les pourcentages de batterie sont inventés) construite sur de vrais conseils de sécurité : FFRandonnée, Sûreté du Québec, Club alpin suisse, FFME, Salomon. Information générale de prévention, pas une formation. En cas de danger : 112.\n\nSources :\n• Sûreté du Québec (conseils si l'on s'égare : arrêter de marcher, rester sur place, se rendre visible ; ceux qui marchent s'éloignent des sentiers)\n• Club alpin suisse (signal de détresse alpin : 6 signaux par minute, 1 minute de pause ; réponse : 3 signaux par minute)\n• FFME (appeler le 112, sifflet et lumière) ; Salomon (position, itinéraire, téléphone allumé) ; PGM (frontale vers le sol, pas vers le ciel)\n• Le récit (Léa, durées, lieux) est de la fiction pédagogique\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Histoire #Randonnée #Survie #Prévention #GestesQuiSauvent #Shorts",
+   "tt_caption": "Suite B : Léa coupe par la forêt 🌲 Mauvaise idée ? 3 % de batterie... Et la suite A ? Dans mon profil ! #histoire #randonnee #survie #prevention #gestesquisauvent #suite",
+   "pinned_comment": "Tu avais voté B ? 😅 Dis-moi en commentaire si tu couperais encore par la forêt ! La suite A (le sentier) est aussi dans mon profil.",
+   "hashtags_yt": [
+    "#Histoire",
+    "#Randonnée",
+    "#Survie",
+    "#Prévention",
+    "#GestesQuiSauvent",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#histoire",
+    "#randonnee",
+    "#survie",
+    "#prevention",
+    "#gestesquisauvent",
+    "#suite"
+   ],
+   "cover": "nova-info/covers/rando-2b.jpg",
+   "duration_s": 65.2,
+   "status": "à valider"
+  },
+  {
+   "slug": "rando-2a",
+   "title": "Nuit en rando : suite A, le sentier",
+   "yt_title": "Nuit en rando, suite A : elle reste sur le sentier 🌲 (que faire quand on est perdu)",
+   "yt_description": "Perdue dans le brouillard sur le sentier : s'arrêter, appeler le 112, se rendre visible.\n\nSuite de « Nuit en rando : tu fais quoi ? » : Léa reste sur le sentier, mais le brouillard efface les balises. Les bons réflexes quand on est perdu : 1) s'arrêter de marcher et rester sur place ; 2) appeler le 112, donner sa position et son itinéraire, garder le téléphone allumé ; 3) se rendre visible : frontale vers le sol (pas vers le ciel) et signal de détresse alpin = 6 signaux par minute (sifflet ou lumière), puis 1 minute de pause ; la réponse des secours est de 3 signaux par minute. Pour la prochaine fois : prévenir quelqu'un de son itinéraire, partir assez tôt, emporter une frontale chargée. 🎬 Histoire de fiction (Léa, les horaires, les distances et les pourcentages de batterie sont inventés) construite sur de vrais conseils de sécurité : FFRandonnée, Sûreté du Québec, Club alpin suisse, FFME, Salomon. Information générale de prévention, pas une formation. En cas de danger : 112.\n\nSources :\n• Sûreté du Québec (conseils si l'on s'égare : arrêter de marcher, rester sur place, se rendre visible ; ceux qui marchent s'éloignent des sentiers)\n• Club alpin suisse (signal de détresse alpin : 6 signaux par minute, 1 minute de pause ; réponse : 3 signaux par minute)\n• FFME (appeler le 112, sifflet et lumière) ; Salomon (position, itinéraire, téléphone allumé) ; PGM (frontale vers le sol, pas vers le ciel)\n• Le récit (Léa, durées, lieux) est de la fiction pédagogique\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Histoire #Randonnée #Survie #Prévention #GestesQuiSauvent #Shorts",
+   "tt_caption": "Suite A : Léa reste sur le sentier 🌲 Perdu(e) ? S'arrêter • 112 • se rendre visible. Et la suite B ? Dans mon profil ! #histoire #randonnee #survie #prevention #gestesquisauvent #suite",
+   "pinned_comment": "Tu avais voté A ? 🌲 Dis-moi si tu connaissais le signal de détresse (6 sifflets par minute) ! La suite B (la forêt) est aussi dans mon profil.",
+   "hashtags_yt": [
+    "#Histoire",
+    "#Randonnée",
+    "#Survie",
+    "#Prévention",
+    "#GestesQuiSauvent",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#histoire",
+    "#randonnee",
+    "#survie",
+    "#prevention",
+    "#gestesquisauvent",
+    "#suite"
+   ],
+   "cover": "nova-info/covers/rando-2a.jpg",
+   "duration_s": 64.636,
+   "status": "à valider"
+  },
+  {
+   "slug": "rando-1",
+   "title": "Nuit en rando : tu fais quoi ? (partie 1)",
+   "yt_title": "Nuit en rando : tu fais quoi ? 🌲 (A ou B, la suite arrive)",
+   "yt_description": "Léa est seule, le brouillard monte, 12 % de batterie. Sentier ou forêt : à toi de choisir.\n\nLéa fait une rando seule en décembre. Il est 17 h, le brouillard monte, son téléphone affiche 12 % et plus de réseau. Option A : rester sur le sentier (2,5 km, balisé). Option B : couper par la forêt (800 m sur la carte). Vote A ou B en commentaire : les deux suites sont publiées ! 🎬 Histoire de fiction (Léa, les horaires, les distances et les pourcentages de batterie sont inventés) construite sur de vrais conseils de sécurité : FFRandonnée, Sûreté du Québec, Club alpin suisse, FFME, Salomon. Information générale de prévention, pas une formation. En cas de danger : 112.\n\nSources :\n• FFRandonnée (conseils : la nuit tombe tôt en hiver, estimer son temps de marche, rentrer avant la nuit)\n• Salomon (conseils de sécurité : itinéraire connu de quelqu'un, frontale chargée, téléphone allumé, position GPS)\n• Tout le récit (Léa, horaires, distances, pourcentages de batterie) est de la fiction pédagogique\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Histoire #Interactif #Randonnée #Survie #Prévention #Shorts",
+   "tt_caption": "Nuit en rando : tu fais quoi ? 🌲 Vote A ou B en commentaire, la suite arrive ! #histoire #interactif #randonnee #survie #prevention #tufaisquoi",
+   "pinned_comment": "Team A (le sentier) ou team B (la forêt) ? 🌲 Réponds A ou B : les deux suites sont déjà prêtes, tu verras si tu avais raison !",
+   "hashtags_yt": [
+    "#Histoire",
+    "#Interactif",
+    "#Randonnée",
+    "#Survie",
+    "#Prévention",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#histoire",
+    "#interactif",
+    "#randonnee",
+    "#survie",
+    "#prevention",
+    "#tufaisquoi"
+   ],
+   "cover": "nova-info/covers/rando-1.jpg",
+   "duration_s": 60.558,
+   "status": "à valider"
+  },
+  {
    "slug": "avalanche",
    "title": "Comment survivre à une avalanche ?",
    "yt_title": "Avalanche : comment survivre ? 🏔️ (ce qu'il ne faut PAS faire, et ce qu'il faut faire)",
