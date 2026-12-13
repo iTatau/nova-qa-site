@@ -1,6 +1,33 @@
 {
  "videos": [
   {
+   "slug": "centralia",
+   "title": "Centralia : la ville qui brûle depuis 1962",
+   "yt_title": "Centralia : la ville américaine qui brûle depuis 1962 🔥 (histoire vraie)",
+   "yt_description": "En 1962, une ville a pris feu. Soixante ans plus tard, elle brûle toujours. Histoire vraie.\n\n⚠️ Âmes sensibles : le récit évoque un enfant en danger (sans image choquante). Centralia, en Pennsylvanie : le feu est signalé en mai 1962, lié à un feu de déchets dans une ancienne mine à ciel ouvert ; il descend dans les galeries de charbon sous la ville et brûle toujours. En février 1981, un garçon de 12 ans tombe dans un gouffre fumant ouvert dans le jardin de sa grand-mère et s'accroche à des racines (monoxyde de carbone, gaz invisible, dans le trou). Après cet accident, les autorités relogent les habitants (environ 42 millions de dollars votés en 1983) ; en 1992 les biens sont expropriés et le code postal est supprimé. Population : 1 017 habitants en 1980, 21 en 2000, 5 en 2020. Estimation : le feu pourrait brûler plus de 100 ans ; l'éteindre dépasserait les capacités du programme de l'État. Certaines valeurs varient selon les sources (âge de l'enfant, profondeur du gouffre) : la vidéo ne retient que ce qui est recoupé. Série « Histoires de ville » n°1.\n\nSources :\n• Département de l'environnement de Pennsylvanie (DEP) : chronologie et FAQ de la mine de Centralia (feu signalé le 27 mai 1962 ; coût d'extinction hors de portée)\n• Wikipédia « Centralia, Pennsylvania » et « Centralia mine fire » (accident de 1981, 42 M$ en 1983, population 1 017 / 21 / 5)\n• History.com : « The Pennsylvania town that has been on fire underground since 1962 » ; Slate / Atlas Obscura ; The Collector ; National Geographic ; PopSci\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#HistoireVraie #Centralia #Mystère #Horreur #Faits #Shorts",
+   "tt_caption": "Centralia : la ville qui brûle depuis 1962 🔥 Histoire vraie. Tu serais parti ou resté ? Réponds en commentaire ! #histoirevraie #centralia #mystere #horreur #apprendresurtiktok #villefantome",
+   "pinned_comment": "Tu serais parti ou tu serais resté ? 🔥 Réponds « JE PARS » ou « JE RESTE » ! Prochaine histoire de ville : abonne-toi pour ne pas la rater.",
+   "hashtags_yt": [
+    "#HistoireVraie",
+    "#Centralia",
+    "#Mystère",
+    "#Horreur",
+    "#Faits",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#histoirevraie",
+    "#centralia",
+    "#mystere",
+    "#horreur",
+    "#apprendresurtiktok",
+    "#villefantome"
+   ],
+   "cover": "nova-info/covers/centralia.jpg",
+   "duration_s": 76.993,
+   "status": "à valider"
+  },
+  {
    "slug": "rando-2b",
    "title": "Nuit en rando : suite B, la forêt",
    "yt_title": "Nuit en rando, suite B : elle coupe par la forêt 🌲 (le choix le plus risqué)",
