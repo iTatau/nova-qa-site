@@ -1,6 +1,33 @@
 {
  "videos": [
   {
+   "slug": "catacombes",
+   "title": "Catacombes : A ou B ? Tu choisis quelle galerie ?",
+   "yt_title": "Perdu dans les catacombes de Paris : A ou B ? 💀 (la suite arrive)",
+   "yt_description": "Ta lampe vient de s'éteindre sous Paris. Deux galeries : un courant d'air tiède, ou une lueur très faible. Tu choisis laquelle ?\n\nEn 1793, selon son épitaphe, un homme est descendu dans les carrières sous Paris et on l'a retrouvé onze ans plus tard (Philibert Aspairt, la légende de la bougie éteinte n'est pas prouvée). Sous la ville, environ 300 km de galeries (chiffre approximatif) dont l'accès est interdit depuis 1955. Cette nuit, c'est toi qui es dedans : ta lampe s'éteint. Option A : le courant d'air tiède, à gauche. Option B : la lueur très faible, à droite. Vote A ou B en commentaire pour la suite. Personne ne meurt dans cette histoire : la partie « toi, cette nuit » est de la fiction. 🎬 Histoire de fiction (Léa, les horaires, les distances et les pourcentages de batterie sont inventés) construite sur de vrais conseils de sécurité : FFRandonnée, Sûreté du Québec, Club alpin suisse, FFME, Salomon. Information générale de prévention, pas une formation. En cas de danger : 112.\n\nSources :\n• Philibert Aspairt (Wikipédia ; Atlas Obscura ; Paris Zigzag) : épitaphe « perdu le 3 novembre 1793, retrouvé onze ans plus tard » ; la bougie éteinte relève de la tradition\n• Environ 300 km de galeries sous Paris : chiffre répété par plusieurs sources (Wikipédia « Mines of Paris », National Geographic), pas de relevé officiel cité\n• Arrêté préfectoral du 2 novembre 1955 interdisant l'accès aux anciennes carrières (cité par annales.org)\n• La partie « toi, cette nuit » (lampe, bruits, deux galeries) est de la fiction : personne ne meurt\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Histoire #Interactif #Catacombes #Paris #Mystère #Shorts",
+   "tt_caption": "Ta lampe s'éteint sous Paris 💀 A : le courant d'air tiède, B : la lueur faible. Tu choisis quoi ? Commente A ou B ! #histoire #interactif #catacombes #paris #mystere #tufaisquoi",
+   "pinned_comment": "A (le courant d'air tiède) ou B (la lueur très faible) ? 💀 Commente ta lettre : la suite arrive selon le vote !",
+   "hashtags_yt": [
+    "#Histoire",
+    "#Interactif",
+    "#Catacombes",
+    "#Paris",
+    "#Mystère",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#histoire",
+    "#interactif",
+    "#catacombes",
+    "#paris",
+    "#mystere",
+    "#tufaisquoi"
+   ],
+   "cover": "nova-info/covers/catacombes.jpg",
+   "duration_s": 35.284,
+   "status": "à valider"
+  },
+  {
    "slug": "centralia",
    "title": "Centralia : la ville qui brûle depuis 1962",
    "yt_title": "Centralia : la ville américaine qui brûle depuis 1962 🔥 (histoire vraie)",
