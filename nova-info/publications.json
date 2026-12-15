@@ -1,6 +1,32 @@
 {
  "videos": [
   {
+   "slug": "voiture-nuit-2",
+   "title": "Seul en voiture la nuit — partie 2",
+   "yt_title": "Il est assis à côté de toi… tu freines, mais regarde le rétro 😱 (Partie 2)",
+   "yt_description": "Il est assis à côté de toi. Il ne cligne pas. À chaque coupure de lumière, il se rapproche. Tu freines… mais regarde bien le rétro.\n\nPartie 2 de l'histoire d'horreur « Seul en voiture la nuit » (100 % fiction, créée pour Nova-Info) : la silhouette du siège passager se rapproche à chaque coupure de lumière, tu freines, le siège est vide… puis tu lèves les yeux vers le rétroviseur. Histoire entièrement fictive : aucun fait réel, tout est inventé. Information : voix de synthèse.\n\nSources :\n• Histoire entièrement fictive, écrite pour Nova-Info (aucun fait réel)\n• Plans 3D créés avec three.js (maison), voix ElevenLabs (voix de synthèse), sons générés\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Shorts #Horreur #Creepy #HistoireDeNuit #Frisson",
+   "tt_caption": "Partie 2 😱 Il est assis à côté de toi et se rapproche à chaque coupure de lumière… regarde le rétro à la fin. Tu aurais freiné ? #horreur #creepy #histoiredenuit #horrortok #partie2 #pourtoi",
+   "pinned_comment": "Tu l'as vu dans le rétro ? 👀 Dis-moi ce que tu aurais fait… et si tu veux une partie 3 !",
+   "hashtags_yt": [
+    "#Shorts",
+    "#Horreur",
+    "#Creepy",
+    "#HistoireDeNuit",
+    "#Frisson"
+   ],
+   "hashtags_tt": [
+    "#horreur",
+    "#creepy",
+    "#histoiredenuit",
+    "#horrortok",
+    "#partie2",
+    "#pourtoi"
+   ],
+   "cover": "nova-info/covers/voiture-nuit-2.jpg",
+   "duration_s": 65.75,
+   "status": "à valider"
+  },
+  {
    "slug": "voiture-nuit",
    "title": "Seul en voiture la nuit : ce bruit derrière toi",
    "yt_title": "Un bruit toutes les 10 secondes derrière toi… regarde le rétro 😱 (Partie 2)",
