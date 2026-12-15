@@ -1,6 +1,31 @@
 {
  "videos": [
   {
+   "slug": "voiture-nuit",
+   "title": "Seul en voiture la nuit : ce bruit derrière toi",
+   "yt_title": "Seul en voiture la nuit, un bruit toutes les 10 secondes 🚗😱 (partie 2 à suivre)",
+   "yt_description": "Deux heures du matin, route déserte. Toutes les dix secondes, un bruit derrière toi. Tu regardes dans le rétro… et à force, tu vois quelque chose.\n\nHistoire d'horreur 100 % fiction (créée pour Nova-Info) : tu roules seul de nuit, et toutes les dix secondes un bruit se produit derrière toi. Le rétroviseur ne montre rien… jusqu'au moment où une forme apparaît sur la banquette arrière, un peu plus près à chaque bruit. Partie 2 à suivre. 🎬 Histoire de fiction (Léa, les horaires, les distances et les pourcentages de batterie sont inventés) construite sur de vrais conseils de sécurité : FFRandonnée, Sûreté du Québec, Club alpin suisse, FFME, Salomon. Information générale de prévention, pas une formation. En cas de danger : 112.\n\nSources :\n• Histoire entièrement fictive, écrite pour Nova-Info (aucun fait réel)\n• Plans 3D créés avec three.js (maison), voix ElevenLabs (voix de synthèse), sons générés\n\nVoix de synthèse (ElevenLabs). Images : NASA, NOAA et autres œuvres du domaine public ; schémas générés par ordinateur. Scénarios hypothétiques : les faits, études et hypothèses sont signalés à l'écran.\n\n#Horreur #Fiction #HistoireDeNuit #Frisson #Shorts",
+   "tt_caption": "Tu roules seul la nuit… toutes les 10 secondes, un bruit derrière toi 🚗😱 Regarde bien le rétro. Partie 2 bientôt ! #horreur #histoiredenuit #frisson #creepy #partie2",
+   "pinned_comment": "Tu aurais regardé dans le rétro… ou accéléré ? 😱 Dis-moi en commentaire, la partie 2 arrive !",
+   "hashtags_yt": [
+    "#Horreur",
+    "#Fiction",
+    "#HistoireDeNuit",
+    "#Frisson",
+    "#Shorts"
+   ],
+   "hashtags_tt": [
+    "#horreur",
+    "#histoiredenuit",
+    "#frisson",
+    "#creepy",
+    "#partie2"
+   ],
+   "cover": "nova-info/covers/voiture-nuit.jpg",
+   "duration_s": 64.876,
+   "status": "à valider"
+  },
+  {
    "slug": "catacombes",
    "title": "Catacombes : A ou B ? Tu choisis quelle galerie ?",
    "yt_title": "Perdu dans les catacombes de Paris : A ou B ? 💀 (la suite arrive)",
